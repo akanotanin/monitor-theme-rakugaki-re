@@ -1,6 +1,6 @@
 # rakugaki re
 
-![rakugaki re](preview.png?v=6)
+![rakugaki re](preview.png?v=7)
 
 极简探针（[Monitor](https://github.com/monitor-probe/monitor)）的第三方主题。整站是一本摊开的手绘笔记本：
 奶白纸面铺着淡蓝横格线、左边一道红页边线，所有框线都是虚线手绘的，一台机器一张歪头卡片、顶边贴着胶带。
